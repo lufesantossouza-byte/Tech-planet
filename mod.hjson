@@ -1,0 +1,6 @@
+name: "tech-planet"
+displayName: "Tech-planet"
+author: "Luiz"
+description: "Um planeta hiper-tecnológico destruído."
+version: "0.1"
+minGameVersion: 154
