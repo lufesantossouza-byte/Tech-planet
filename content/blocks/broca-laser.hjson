@@ -1,0 +1,12 @@
+type: Drill
+name: "Broca de Plasma Inicial"
+description: "Extrai sucata tecnológica e minérios básicos usando feixes térmicos."
+size: 2
+tier: 2
+drillTime: 280
+alwaysUnlocked: true
+category: production
+research: "nucleo-nexon"
+requirements: [
+  sucata-tech/12
+]

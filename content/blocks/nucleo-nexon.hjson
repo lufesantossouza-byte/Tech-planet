@@ -1,0 +1,19 @@
+type: CoreBlock
+name: "Núcleo Auxiliar de Nexon"
+description: "Unidade central de comando e armazenamento."
+size: 3
+health: 1500
+itemCapacity: 4000
+unitCapModifier: 8
+unitType: "alpha"
+alwaysUnlocked: true
+isFirstTier: true
+category: effect
+research: {
+  root: true
+  name: "Nexon"
+  planet: "tech-planet-nexon"
+}
+requirements: [
+  sucata-tech/500
+]
