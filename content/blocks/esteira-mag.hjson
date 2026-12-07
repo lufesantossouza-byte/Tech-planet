@@ -1,0 +1,15 @@
+type: Conveyor
+name: "Esteira Magnética"
+description: "Transporta recursos usando trilhos eletromagnéticos."
+health: 60
+speed: 0.05
+displayedSpeed: 7
+alwaysUnlocked: true
+category: distribution
+shownPlanets: [
+  "tech-planet-nexon"
+]
+research: "nucleo-nexon"
+requirements: [
+  sucata-tech/1
+]

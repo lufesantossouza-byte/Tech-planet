@@ -1,0 +1,62 @@
+localizedName: "Nexon"
+description: "Um mundo hiper-tecnológico em ruínas."
+parent: "sun"
+radius: 1
+startSector: 1
+sectorSize: 1
+orbitRadius: 28
+orbitTime: 180
+atmosphereRadIn: 0.02
+atmosphereRadOut: 0.3
+atmosphereColor: "90a4ae"
+accessible: true
+alwaysUnlocked: true
+allowLaunchToNumbered: false
+clearSectorOnLose: true
+defaultCore: "nucleo-nexon"
+generator: "SerpuloPlanetGenerator"
+itemWhitelist: [
+  "sucata-tech"
+]
+mesh: {
+  type: NoiseMesh
+  seed: 42
+  divisions: 4
+  radius: 0.9
+  color1: "2c3136"
+  color2: "54606b"
+  octaves: 3
+  persistence: 0.8
+  scale: 1
+}
+cloudMesh: {
+  type: MultiMesh
+  meshes: [
+    // Camada 1: Nuvens atmosféricas brancas baixas
+    {
+      type: HexSkyMesh
+      seed: 12
+      speed: 0.35
+      radius: 0.25
+      divisions: 5
+      color: "e8f1f588"
+      octaves: 3
+      persistence: 0.5
+      scale: 1.1
+      thresh: 0.48
+    }
+    // Camada 2: Destroços/placas cor grafite de Serpulo bem altos na órbita
+    {
+      type: HexSkyMesh
+      seed: 77
+      speed: -0.18
+      radius: 0.67
+      divisions: 4
+      color: "6b77a1dd"
+      octaves: 1
+      persistence: 0.3
+      scale: 0.8
+      thresh: 0.60
+    }
+  ]
+}
