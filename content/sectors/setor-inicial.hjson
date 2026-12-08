@@ -1,0 +1,9 @@
+localizedName: "Ruínas de Chegada"
+description: "Setor inicial de Nexon. Extraia sucata tecnológica e defenda o núcleo."
+planet: "tech-planet-nexon"
+sector: 1
+map: "setor-inicial.msav"
+difficulty: 1
+captureWave: 15
+alwaysUnlocked: true
+research: "nucleo-nexon"

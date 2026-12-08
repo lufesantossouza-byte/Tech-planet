@@ -1,0 +1,17 @@
+localizedName: "Veios de Metagétio"
+description: "Uma região tomada pelo metatecélio onde afloram os primeiros depósitos puros de metagétio."
+planet: "tech-planet-nexon"
+sector: 2
+captureWave: 15
+difficulty: 2
+overrideLaunchDefaults: true
+useDefaultLoadout: false
+research: {
+  parent: "setor-inicial"
+  objectives: [
+    {
+      type: SectorComplete
+      preset: "setor-inicial"
+    }
+  ]
+}

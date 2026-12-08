@@ -1,0 +1,5 @@
+type: Floor
+name: "Metatecélio"
+description: "Uma rede orgânica de filamentos metálicos e circuitos vivos que tomou conta do solo de Nexon."
+variants: 2
+speedMultiplier: 1.08

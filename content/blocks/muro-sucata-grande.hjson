@@ -1,0 +1,15 @@
+type: Wall
+name: "Muro de Sucata Grande"
+description: "Barreira blindada pesada de 2x2 blocos montada com placas espessas de sucata tecnológica."
+size: 2
+health: 1440
+variants: 2
+alwaysUnlocked: true
+category: defense
+shownPlanets: [
+  "tech-planet-nexon"
+]
+research: "muro-sucata"
+requirements: [
+  sucata-tech/24
+]

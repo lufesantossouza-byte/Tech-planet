@@ -1,0 +1,14 @@
+type: Router
+name: "Roteador Magnético"
+description: "Divide os recursos recebidos igualmente para todas as saídas conectadas."
+health: 60
+speed: 8
+alwaysUnlocked: true
+category: distribution
+shownPlanets: [
+  "tech-planet-nexon"
+]
+research: "esteira-mag"
+requirements: [
+  sucata-tech/3
+]

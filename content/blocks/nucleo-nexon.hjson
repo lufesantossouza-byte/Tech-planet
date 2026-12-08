@@ -1,0 +1,22 @@
+type: CoreBlock
+name: "Núcleo Auxiliar de Nexon"
+description: "Unidade central compacta projetada para operar nas ruínas de Nexon."
+size: 3
+health: 1200
+itemCapacity: 4000
+unitType: "nave-nexon"
+unitCapModifier: 8
+alwaysUnlocked: true
+category: effect
+shownPlanets: [
+  "tech-planet-nexon"
+]
+research: {
+  root: true
+  name: "Nexon"
+  planet: "tech-planet-nexon"
+  requiresUnlock: false
+}
+requirements: [
+  sucata-tech/150
+]

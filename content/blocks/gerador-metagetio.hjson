@@ -1,0 +1,23 @@
+type: ConsumeGenerator
+name: "Reator de Metagétio"
+description: "Converte a energia bio-metálica do metagétio em eletricidade estável."
+size: 2
+health: 260
+powerProduction: 2.0
+itemDuration: 120
+generateEffect: generatespark
+consumes: {
+  items: [
+    metagetio/1
+  ]
+}
+alwaysUnlocked: true
+category: power
+shownPlanets: [
+  "tech-planet-nexon"
+]
+research: "poste-nexon"
+requirements: [
+  sucata-tech/35
+  metagetio/20
+]

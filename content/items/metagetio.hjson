@@ -1,0 +1,7 @@
+name: "Metagétio"
+description: "Mineral metálico-orgânico denso extraído das formações profundas de Nexon, excelente condutor de energia."
+color: "4dd0e1"
+hardness: 2
+cost: 1.5
+alwaysUnlocked: true
+research: "sucata-tech"

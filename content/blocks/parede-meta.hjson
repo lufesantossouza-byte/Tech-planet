@@ -1,0 +1,4 @@
+type: StaticWall
+name: "Parede de Metatecélio"
+description: "Formação densa e calcificada de filamentos cibernéticos e metal orgânico."
+variants: 3

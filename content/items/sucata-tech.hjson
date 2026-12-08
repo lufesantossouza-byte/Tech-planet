@@ -1,0 +1,6 @@
+name: "Sucata Tecnológica"
+description: "Restos metálicos de antigas máquinas."
+color: "3b7a85"
+cost: 1
+hardness: 1
+research: "nucleo-nexon"

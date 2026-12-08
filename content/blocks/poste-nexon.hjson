@@ -1,0 +1,17 @@
+type: PowerNode
+name: "Nó Condutor de Nexon"
+description: "Transmite energia elétrica a curta distância entre geradores e estruturas."
+size: 1
+health: 90
+maxNodes: 8
+laserRange: 6
+alwaysUnlocked: true
+category: power
+shownPlanets: [
+  "tech-planet-nexon"
+]
+research: "nucleo-nexon"
+requirements: [
+  sucata-tech/2
+  metagetio/2
+]
